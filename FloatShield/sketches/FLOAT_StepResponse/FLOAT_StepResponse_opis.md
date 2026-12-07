@@ -104,7 +104,7 @@ Hitrost: 5 vrstic/s normalno, 40 vrstic/s med stepom in APRBS ter 4 s po njunem 
 
 ## 6. Kako vklopiti zaščito pred stropom
 
-V `FLOAT_StepResponse` je zaščita odstranjena (v originalnem `FLOAT_StepR1` je bila izklopljena z `CEIL_GUARD_MM = 0.0`). Če jo želiš, jo dodaš z naslednjimi tremi spremembami. Druge spremembe niso potrebne.
+V `FLOAT_StepResponse` zaščite pred stropom ni. Če jo želiš, jo dodaš z naslednjimi tremi spremembami. Druge spremembe niso potrebne.
 
 **Parametra, ki ju nastavljaš:**
 

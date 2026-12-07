@@ -1,10 +1,6 @@
 /*
   FLOAT_StepResponse - FloatShield RELEASE 1 (ventilator na pinu 3, laser VL53L0X).
-  Zaprta zanka (regulator iz v2.6) z referenco in STEPOM ventilatorja, ki ju nastavljamo iz Serial Monitorja.
-
-  Preurejena razlicica FLOAT_StepR1 (v3.2) z ISTO logiko in ISTIMI stevili. Spremenjena je samo organizacija kode:
-  loop() je kratek seznam korakov, vsaka naloga je v svoji funkciji. Odstranjena je mrtva koda
-  (zascita pred stropom je bila ze izklopljena, omejitvi pozicije koraka sta bili izklopljeni).
+  Zaprta zanka (regulator kot v FLOAT_PotReference) z referenco in STEPOM ventilatorja, ki ju nastavljamo iz Serial Monitorja.
 
   NE uporablja knjiznice AutomationShield. Uporablja kopijo gonilnika VL53L0X iz te mape
   (VL53L0X.h / VL53L0X.cpp). Potenciometer se NE uporablja.
@@ -15,7 +11,7 @@
   ce 200 ms ne pride noben nov znak).
   Ukazi (vpisi, nato Send):
     g       zagon (po preverjanjih na zacetku)
-    r45     REFERENCA 45 % (dovoljeno 10..75). Premakne se gladko (prefilter iz v2.6).
+    r45     REFERENCA 45 % (dovoljeno 10..75). Premakne se gladko (prefilter).
     d10     STEP ventilatorja: ventilator takoj skoci za +10 % (dovoljeno -20..+20) glede na moc,
             ki jo ima v tistem trenutku, in tam ostane. Primer: lebdenje 42 % -> 52 %.
     d-5     enako, a 5 % manj ventilatorja.
@@ -83,7 +79,7 @@ const unsigned long FANOFF_MS = 2000;         // ob koncu se ventilator v tem ca
 const float R_MIN = 10.0, R_MAX = 75.0;       // dovoljeno obmocje reference (%)
 const float BOTTOM_PCT = 5.0;                 // referenca ob koncu (ukaz s)
 
-// regulator (isti kot v2.6)
+// regulator (isti kot v FLOAT_PotReference)
 const float WN = 0.8, V_MAX = 6.0, A_MAX = 2.0;
 const float K_FF = 4.35, TB_FF = 1.1;
 const float KP = 0.6, TI = 4.0, TD = 0.4;
@@ -224,7 +220,7 @@ void waitForStart() {
 }
 
 void printLogHeader() {
-  Serial.println(F("# StepResponse (brez omejitev pozicije, brez zascite pred stropom); Ts=25 ms; U_MAX=65; regulator kot v2.6 (WN 0.8, V_MAX 6, A_MAX 2, KP 0.6, TI 4, TD 0.4)"));
+  Serial.println(F("# StepResponse (brez omejitev pozicije, brez zascite pred stropom); Ts=25 ms; U_MAX=65; regulator (WN 0.8, V_MAX 6, A_MAX 2, KP 0.6, TI 4, TD 0.4)"));
   Serial.print(F("# dBottom_mm=")); Serial.println(dBottom, 1);
   Serial.println(F("t_ms,ref,r,y_raw,y_filt,u_ctrl,u_app,step,mode"));
 }

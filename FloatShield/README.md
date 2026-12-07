@@ -23,10 +23,10 @@ Namesto tega vsaka skica vsebuje svojo kopijo originalnega gonilnika senzorja (`
 - Odpri `.ino` iz ene od map v `sketches/`, naloži program in odpri Serial Monitor (115200 baud).
 - Ob zagonu se ventilator izklopi, senzor se preveri (20 meritev) in izmeri se razdalja do dna. Program čaka na ukaz `g` + Send.
 
-| Skica | Namen | Serijski ukazi | Zadnja različica |
-|---|---|---|---|
-| [FLOAT_PotReference](sketches/FLOAT_PotReference/FLOAT_PotReference.ino) | Višina valja sledi potenciometru na ploščici | `g` zagon, `x` stop, `s` konec | prva objava |
-| [FLOAT_StepResponse](sketches/FLOAT_StepResponse/FLOAT_StepResponse.ino) | Referenca, step ventilatorja in APRBS test iz Serial Monitorja za identifikacijo | `g`, `r45`, `d10`, `d0`, `h`, `k0`/`k1`, `t5`, `a2`, `x`, `s` | prva objava |
+| Skica | Namen | Serijski ukazi |
+|---|---|---|
+| [FLOAT_PotReference](sketches/FLOAT_PotReference/FLOAT_PotReference.ino) | Višina valja sledi potenciometru na ploščici | `g` zagon, `x` stop, `s` konec |
+| [FLOAT_StepResponse](sketches/FLOAT_StepResponse/FLOAT_StepResponse.ino) | Referenca, step ventilatorja in APRBS test iz Serial Monitorja za identifikacijo | `g`, `r45`, `d10`, `d0`, `h`, `k0`/`k1`, `t5`, `a2`, `x`, `s` |
 
 Natančen opis vsake skice (potek, funkcije, ukazi, log) je v datoteki `_opis.md` v njeni mapi.
 

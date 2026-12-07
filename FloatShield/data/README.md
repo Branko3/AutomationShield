@@ -4,7 +4,7 @@ Majhni vzorčni logi iz FloatShield R1. Surovi izpis iz Serial Monitorja, brez o
 
 ## Step odzivi
 
-Datoteke `step_*.txt` so izpis skice `FLOAT_StepResponse` (v času meritve še pod imenom `FLOAT_StepR1` v3.2, logika je ista). Regulator je bil med stepom **zamrznjen** (`k0`): ventilator je bil natančno (moč ob začetku stepa + step). Vsak step je bil končan z ukazom `d0`, na koncu pa je bil program končan s tipko `s`.
+Datoteke `step_*.txt` so izpis skice `FLOAT_StepResponse`. Regulator je bil med stepom **zamrznjen** (`k0`): ventilator je bil natančno (moč ob začetku stepa + step). Vsak step je bil končan z ukazom `d0`, na koncu pa je bil program končan s tipko `s`.
 
 | Datoteka | Reference | Stepi |
 |---|---|---|
@@ -28,6 +28,6 @@ Format je isti kot pri stepih. Vrstice APRBS so tiste z `mode = 4` (3600 vrstic,
 
 ## Sledenje potenciometru
 
-`pot_reference_v26.txt` je izpis regulatorja v2.6 (isti regulator kot v `FLOAT_PotReference`) med sledenjem potenciometru in koncem s tipko `s`.
+`pot_reference.txt` je izpis regulatorja iz `FLOAT_PotReference` med sledenjem potenciometru in koncem s tipko `s`.
 
 Format: `r:<referenca %>,y:<višina %>,u:<ventilator %>,p:<potenciometer %>`. Izpis vsak 4. vzorec (100 ms), Ts = 25 ms. Vrstice z `>>` so sporočila, uvodne vrstice so zaglavje. `y` je zglajen (`Y_ALPHA` 0,5), surove razdalje v mm ni.

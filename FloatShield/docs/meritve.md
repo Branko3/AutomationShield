@@ -74,4 +74,4 @@ Opažanja:
 
 ## 3. Sledenje potenciometru
 
-Datoteka `pot_reference_v26.txt` je izpis regulatorja, ki je enak tistemu v `FLOAT_PotReference`: valj sledi potenciometru, na koncu pa uporabnik pošlje `s`. Referenca je dosegla 75 % (zgornja meja), valj pa največ 76,6 %, ventilator je bil največ 47,3 %. Zaščita pred stropom ni reagirala. Konec je potekal brez težav (valj se je spustil na dno, ventilator se je ugasnil).
+Datoteka `pot_reference.txt` je izpis regulatorja, ki je enak tistemu v `FLOAT_PotReference`: valj sledi potenciometru, na koncu pa uporabnik pošlje `s`. Referenca je dosegla 75 % (zgornja meja), valj pa največ 76,6 %, ventilator je bil največ 47,3 %. Zaščita pred stropom ni reagirala. Konec je potekal brez težav (valj se je spustil na dno, ventilator se je ugasnil).

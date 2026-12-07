@@ -2,9 +2,6 @@
   FLOAT_PotReference - FloatShield RELEASE 1 (brez DAC, ventilator preko MOSFET-a, PWM na pinu 3).
   Visina valja sledi referencnemu potenciometru na ploscici (A0).
 
-  Preurejena razlicica FLOAT_BalanceR1_v27 z ISTO logiko in ISTIMI stevili. Spremenjena je samo organizacija kode:
-  vsaka naloga je v svoji kratki funkciji.
-
   NE uporablja knjiznice AutomationShield (njen .cpp je vedno preveden za release 4 = DAC,
   ki ga ta ploscica nima). Uporablja kopijo gonilnika VL53L0X iz te mape.
 
@@ -77,7 +74,7 @@ const float WN = 0.8;                         // 1/s: manjse = gladkeje in pocas
 const float V_MAX = 6.0;                      // omejitev hitrosti reference, % na sekundo
 const float A_MAX = 2.0;                      // omejitev pospeska reference, % na sekundo^2
 
-// model za feed-forward (identificiran iz logov v2.4)
+// model za feed-forward
 const float K_FF = 4.35;                      // hitrost valja v %/s za 1 % ventilatorja nad lebdenjem
 const float TB_FF = 1.1;                      // casovna konstanta valja, s
 
