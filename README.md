@@ -6,7 +6,7 @@ Zasebna zbirka skic Arduino in kratke sistemske dokumentacije za izobraževalne 
 
 | Naprava | Opis |
 |---|---|
-| [FloatShield](FloatShield/README.md) | TODO |
+| [FloatShield](FloatShield/README.md) | ✅ |
 | [AeroShield](AeroShield/README.md) | TODO |
 | [BOBShield](BOBShield/README.md) | TODO |
 | [MagnetoShield](MagnetoShield/README.md) | TODO |
