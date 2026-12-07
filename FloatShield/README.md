@@ -41,10 +41,6 @@ Natančen opis vsake skice (potek, funkcije, ukazi, log) je v datoteki `_opis.md
 ## Vsebina mape
 
 - `sketches/` – skice Arduino
-- `docs/` – parametri, model in meritve
-- `analysis/` – skripti za analizo
-- `data/` – majhni vzorčni dnevniki
-
-## Opombe
-
-Neznane vrednosti ostanejo označene z `TODO`.
+- `docs/` – [model](docs/model.md), [parametri](docs/parametri.md) in [meritve](docs/meritve.md) (s slikami v `docs/img/`)
+- `analysis/` – skripta `plot_koraki.py` (grafi stepov) in `ident_aprbs.py` (identifikacija modela iz APRBS testov); zahtevata Python z `numpy`, `scipy` in `matplotlib`
+- `data/` – majhni vzorčni dnevniki (stepi, APRBS, sledenje potenciometru)

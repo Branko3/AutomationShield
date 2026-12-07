@@ -20,6 +20,12 @@ Format (CSV, glava je v datoteki): `t_ms,ref,r,y_raw,y_filt,u_ctrl,u_app,step,mo
 
 Grafi vseh stepov so v `docs/img/`.
 
+## APRBS testi
+
+Datoteke `aprbs_ref<referenca>_a2.txt` so izpis skice `FLOAT_StepResponse` med ukazom `a2`: regulator drži valj na referenci 25, 40 ali 55 %, izhodu pa se 90 s prištevajo naključni skoki ventilatorja do ±2 %. Ukaz `a2` je bil poslan po tem, ko se je valj umiril na referenci; na koncu je bil program končan z `s`.
+
+Format je isti kot pri stepih. Vrstice APRBS so tiste z `mode = 4` (3600 vrstic, vzorčenje 25 ms); stolpec `step` takrat vsebuje prišteti ventilator v %. Datoteke vsebujejo tudi zaglavje skice in vrstice pred in po testu, zato jih obdela `analysis/ident_aprbs.py`, ki vzame samo vrstice z `mode = 4`.
+
 ## Sledenje potenciometru
 
 `pot_reference_v26.txt` je izpis regulatorja v2.6 (isti regulator kot v `FLOAT_PotReference`) med sledenjem potenciometru in koncem s tipko `s`.
