@@ -21,11 +21,12 @@ Namesto tega vsaka skica vsebuje svojo kopijo originalnega gonilnika senzorja (`
 - Ožičenje: ventilator (gate MOSFET-a) na pin 3, senzor VL53L0X na I2C, potenciometer za referenco na A0 (samo `FLOAT_PotReference`). Shema, seznam delov in podrobnosti ožičenja: [wiki FloatShield](https://github.com/gergelytakacs/AutomationShield/wiki/FloatShield).
 - **Napajanje:** 12 V adapter v vtičnici Arduina in hkrati USB. Samo z USB je ventilator prešibak.
 - Odpri `.ino` iz ene od map v `sketches/`, naloži program in odpri Serial Monitor (115200 baud).
-- Ob zagonu se ventilator izklopi, senzor se preveri (20 meritev) in izmeri se razdalja do dna. Program čaka na ukaz `g` + Send.
+- Ob zagonu se ventilator izklopi, senzor se preveri (20 meritev) in izmeri se razdalja do dna. Program čaka na ukaz `g` + Send (razen `FLOAT_PotAutoReference`, ki se zažene sam).
 
 | Skica | Namen | Serijski ukazi |
 |---|---|---|
 | [FLOAT_PotReference](sketches/FLOAT_PotReference/FLOAT_PotReference.ino) | Višina valja sledi potenciometru na ploščici | `g` zagon, `x` stop, `s` konec |
+| [FLOAT_PotAutoReference](sketches/FLOAT_PotAutoReference/FLOAT_PotAutoReference.ino) | Enako kot `FLOAT_PotReference`, vendar se zažene sam po vklopu 12 V (brez USB in ukaza `g`) | brez ukazov; `x`, `s` samo z USB |
 | [FLOAT_StepResponse](sketches/FLOAT_StepResponse/FLOAT_StepResponse.ino) | Referenca, step ventilatorja in APRBS test iz Serial Monitorja za identifikacijo | `g`, `r45`, `d10`, `d0`, `h`, `k0`/`k1`, `t5`, `a2`, `x`, `s` |
 
 Natančen opis vsake skice (potek, funkcije, ukazi, log) je v datoteki `_opis.md` v njeni mapi.
