@@ -1,0 +1,23 @@
+# Surovi dnevniki in izvoženi CSV
+**/data/raw/
+*.csv
+!**/data/samples/
+!**/data/samples/**
+
+# Python
+__pycache__/
+.venv/
+
+# Arduino
+build/
+*.hex
+*.elf
+*.eep
+
+# Operacijski sistem
+.DS_Store
+Thumbs.db
+
+# Urejevalniki
+.vscode/
+.idea/

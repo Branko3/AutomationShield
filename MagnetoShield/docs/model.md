@@ -1,0 +1,3 @@
+# Model
+
+Opis modela: `TODO`.
